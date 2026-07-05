@@ -64,6 +64,8 @@ Contiene:
 
 ## Parte 1 — Dashboard
 
+**Demo en vivo:** [https://dashboard-xi-nine-20.vercel.app](https://dashboard-xi-nine-20.vercel.app)
+
 Aplicación en **Next.js 14** con datos estáticos (no requiere base de datos externa). Lista para desplegar en Vercel.
 
 ```bash
