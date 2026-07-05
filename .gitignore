@@ -1,0 +1,22 @@
+# Next.js
+dashboard/.next/
+dashboard/node_modules/
+dashboard/out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Claude
+.CLAUDE/

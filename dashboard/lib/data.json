@@ -1,0 +1,172 @@
+{
+  "kpis": {
+    "total_appointments": 200,
+    "total_patients": 50,
+    "total_doctors": 10,
+    "cancelled_pct": 25.5,
+    "noshow_pct": 26.0,
+    "completed_pct": 23.0,
+    "total_cost": 551249.85,
+    "avg_cost_per_treatment": 2756.25
+  },
+  "status_data": [
+    {
+      "status": "Scheduled",
+      "count": 51
+    },
+    {
+      "status": "No-show",
+      "count": 52
+    },
+    {
+      "status": "Cancelled",
+      "count": 51
+    },
+    {
+      "status": "Completed",
+      "count": 46
+    }
+  ],
+  "month_data": [
+    {
+      "month": "2023-01",
+      "citas": 20
+    },
+    {
+      "month": "2023-02",
+      "citas": 14
+    },
+    {
+      "month": "2023-03",
+      "citas": 19
+    },
+    {
+      "month": "2023-04",
+      "citas": 25
+    },
+    {
+      "month": "2023-05",
+      "citas": 19
+    },
+    {
+      "month": "2023-06",
+      "citas": 18
+    },
+    {
+      "month": "2023-07",
+      "citas": 16
+    },
+    {
+      "month": "2023-08",
+      "citas": 15
+    },
+    {
+      "month": "2023-09",
+      "citas": 11
+    },
+    {
+      "month": "2023-10",
+      "citas": 14
+    },
+    {
+      "month": "2023-11",
+      "citas": 17
+    },
+    {
+      "month": "2023-12",
+      "citas": 12
+    }
+  ],
+  "reason_data": [
+    {
+      "reason": "Checkup",
+      "count": 45
+    },
+    {
+      "reason": "Consultation",
+      "count": 43
+    },
+    {
+      "reason": "Therapy",
+      "count": 42
+    },
+    {
+      "reason": "Follow-up",
+      "count": 41
+    },
+    {
+      "reason": "Emergency",
+      "count": 29
+    }
+  ],
+  "cost_by_type": [
+    {
+      "type": "MRI",
+      "avg_cost": 3224.95
+    },
+    {
+      "type": "Physiotherapy",
+      "avg_cost": 2761.61
+    },
+    {
+      "type": "X-Ray",
+      "avg_cost": 2698.87
+    },
+    {
+      "type": "Chemotherapy",
+      "avg_cost": 2629.71
+    },
+    {
+      "type": "ECG",
+      "avg_cost": 2532.22
+    }
+  ],
+  "top3_cancel": [
+    {
+      "patient": "Robert Taylor",
+      "pct": 100.0,
+      "total": 2,
+      "cancelled": 2
+    },
+    {
+      "patient": "Alex Johnson",
+      "pct": 75.0,
+      "total": 4,
+      "cancelled": 3
+    },
+    {
+      "patient": "Michael Taylor",
+      "pct": 66.7,
+      "total": 3,
+      "cancelled": 2
+    }
+  ],
+  "spec_data": [
+    {
+      "spec": "Pediatrics",
+      "count": 98
+    },
+    {
+      "spec": "Dermatology",
+      "count": 70
+    },
+    {
+      "spec": "Oncology",
+      "count": 32
+    }
+  ],
+  "branch_data": [
+    {
+      "branch": "Central Hospital",
+      "count": 84
+    },
+    {
+      "branch": "Eastside Clinic",
+      "count": 62
+    },
+    {
+      "branch": "Westside Clinic",
+      "count": 54
+    }
+  ]
+}
